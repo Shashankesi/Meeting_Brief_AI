@@ -32,10 +32,10 @@ node_modules/
 *.log
 
 # Runtime uploads & exports
-uploads/*
-!uploads/.gitkeep
-exports/*
-!exports/.gitkeep
+**/uploads/*
+!**/uploads/.gitkeep
+**/exports/*
+!**/exports/.gitkeep
 
 # OS & IDE generated
 .DS_Store
