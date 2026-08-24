@@ -1,0 +1,5 @@
+# Section 11: Conclusion
+
+We presented an evidence-grounded meeting brief generation system that eliminates LLM hallucinations and temporal inversions through an intermediate **Claim–Evidence–Temporal Verification Graph**. By integrating in-process PyAV audio decoding, local OpenAI Whisper automatic speech recognition, an 11-class information taxonomy extractor, bidirectional lexical grounding, a finite state machine for temporal evolution, and a conflict detection engine, the architecture produces verified, auditable meeting briefs.
+
+A controlled ablation study across six configurations (A0–A4b) confirms that coupling speaker awareness with lexical citation grounding and temporal state machines eliminates unsupported assertions and significantly improves decision and action item precision. Double-blind human evaluations confirm marked improvements in factual correctness and practical utility. The entire system is implemented, tested, and verified for local privacy-preserving execution.

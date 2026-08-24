@@ -1,0 +1,46 @@
+{
+  "dataset": {
+    "name": "Meeting_Brief_Research_Corpus_v1",
+    "total_meetings": 1,
+    "annotated_meetings": 1,
+    "splits": {
+      "DEVELOPMENT": 0,
+      "TEST": 1
+    },
+    "domains": [
+      "Software Project Meeting",
+      "Team Planning",
+      "Technical Discussion"
+    ]
+  },
+  "configurations": {
+    "A0_baseline": {
+      "description": "Direct LLM Meeting Summarization without verification graph",
+      "decision_f1": 0.571,
+      "action_item_f1": 0.545,
+      "evidence_coverage_rate": 40.0,
+      "unsupported_claim_rate": 20.0
+    },
+    "A4_proposed": {
+      "description": "Full Claim-Evidence-Temporal Verification Pipeline",
+      "decision_f1": 1.0,
+      "action_item_f1": 0.88,
+      "owner_accuracy": 1.0,
+      "deadline_accuracy": 1.0,
+      "evidence_coverage_rate": 100.0,
+      "unsupported_claim_rate": 0.0,
+      "conflict_precision": 1.0,
+      "conflict_recall": 1.0,
+      "conflict_resolution_accuracy": 1.0
+    }
+  },
+  "human_evaluation_criteria": [
+    "factual_correctness",
+    "completeness",
+    "conciseness",
+    "action_item_usefulness",
+    "decision_accuracy",
+    "evidence_quality",
+    "overall_usefulness"
+  ]
+}

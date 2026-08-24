@@ -1,0 +1,25 @@
+# Phase 16B Manual QA Checklist
+
+- [x] Backend starts successfully without import errors
+- [x] Frontend starts successfully with Vite dev server
+- [x] User Mode starts empty when no user meetings exist
+- [x] Demo data isolated in Demo Mode
+- [x] Research data isolated in Research Mode
+- [x] Real audio files (WAV, MP3, M4A, MP4, MKV) upload cleanly
+- [x] Audio validation rejects empty (0 byte) files
+- [x] Audio validation rejects unsupported extensions (`.exe`, `.bin`)
+- [x] Media decoding via PyAV converts audio to 16kHz mono float32
+- [x] Whisper model cached thread-safely per process
+- [x] Transcript appears with accurate start/end timestamps
+- [x] Speakers appear honestly under "Speaker attribution" label
+- [x] Decisions are grounded with verifiable quotes
+- [x] Action items contain "Not specified" for missing owners/deadlines
+- [x] Summary statements are not promoted to action items
+- [x] Evidence links trigger transcript highlighting
+- [x] Timeline evolution displays decision and action modifications
+- [x] Conflicts correctly distinguish OPEN and RESOLVED states
+- [x] Invalid/corrupted audio produces informative error message
+- [x] Duplicate uploads prompt warning with `[Upload Anyway]` option
+- [x] Processing failures transition to `status="failed"` without ghost states
+- [x] Meeting persists across page reloads
+- [x] Research Mode remains completely isolated from user data

@@ -1,0 +1,40 @@
+{
+  "dataset_metadata": {
+    "project": "Evidence-Grounded Intelligent Meeting Brief Generation",
+    "dataset_version": "v1.0.0",
+    "minimum_target_size": 20,
+    "current_verified_count": 1,
+    "progress_status": "DATASET EXPANSION REQUIRED",
+    "last_updated": "2026-08-21T18:58:00Z",
+    "deterministic_split_seed": 42
+  },
+  "meetings": [
+    {
+      "meeting_id": "M001",
+      "title": "Database Architecture & Q3 Sprint Planning Sync",
+      "domain": "Software Project Meeting",
+      "duration_seconds": 330.0,
+      "speaker_count": 3,
+      "language": "en",
+      "audio_format": "WAV",
+      "dataset_split": "TEST",
+      "privacy_status": "LOCAL_PROCESSING",
+      "consent_status": "CONSENT_CONFIRMED",
+      "anonymization_status": "RAW_PRIVATE",
+      "ground_truth_status": "VERIFIED",
+      "is_complex_case": true,
+      "complex_case_tags": [
+        "DECISION_EVOLUTION_FSM",
+        "DEADLINE_UPDATE",
+        "OWNER_AMENDMENT",
+        "ARCHITECTURAL_CONFLICT"
+      ],
+      "annotation_count": 5,
+      "annotator_ids": [
+        "Annotator_1"
+      ],
+      "is_frozen_test": true,
+      "frozen_version": "v1.0.0"
+    }
+  ]
+}
